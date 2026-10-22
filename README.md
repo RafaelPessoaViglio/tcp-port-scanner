@@ -44,8 +44,8 @@ The project focuses on:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/network-port-scanner.git
-cd network-port-scanner
+https://github.com/RafaelPessoaViglio/tcp-port-scanner
+cd tcp-port-scanner
 ```
 
 (Optional) Create a virtual environment:
